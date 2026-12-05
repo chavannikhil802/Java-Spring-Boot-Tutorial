@@ -1,5 +1,4 @@
 $kind: http-request
-name: localhost:8080/api/students/getAll
 description: ""
 url: localhost:8080/api/students/getAll
 method: GET
