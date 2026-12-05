@@ -27,6 +27,10 @@ public class StudentController {
     @GetMapping("/get/{id}")
     public ResponseEntity<Student> getStudent(@PathVariable Long id) {
         Student studentResponse = studentService.getStudent(id);
+
+        if(studentResponse == null) {
+            return ResponseEntity.notFound().build();
+        }
         return ResponseEntity.ok(studentResponse);
     }
 }
