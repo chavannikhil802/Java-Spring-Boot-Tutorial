@@ -25,7 +25,7 @@ public class StudentController {
 
     // READ ONE STUDENT
     @GetMapping("/get")
-    public ResponseEntity<Student> getStudent() {
+    public ResponseEntity<Student> getStudent(@PathVariable Long id) {
 
     }
 }
