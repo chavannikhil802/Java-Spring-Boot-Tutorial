@@ -38,7 +38,7 @@ public class StudentController {
 
     // READ ONE STUDENT
     @GetMapping("/getAll")
-    public ResponseEntity<List<Student>> getAllStudents(@PathVariable Long id) {
+    public ResponseEntity<List<Student>> getAllStudents() {
         List<Student> studentList = studentService.getAllStudents();
 
         if(studentList.isEmpty()) {

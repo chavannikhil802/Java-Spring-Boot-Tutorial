@@ -1,4 +1,21 @@
 $kind: http-request
-url: ""
-method: GET
+url: localhost:8080/api/students/create
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\": 2, \r
+
+    \    \"name\": \"Neha\", \r
+
+    \    \"email\": \"chavanneha@gmail.com\", \r
+
+    \    \"age\": 31, \r
+
+    \    \"rollNo\": 2, \r
+
+    \    \"subject\": \"Spring Boot\"\r
+
+    }"
 order: 1000
