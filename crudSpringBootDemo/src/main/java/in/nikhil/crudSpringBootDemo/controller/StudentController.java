@@ -6,6 +6,8 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 @RestController
 @RequestMapping("/api/students")
 public class StudentController {
@@ -32,5 +34,16 @@ public class StudentController {
             return ResponseEntity.notFound().build();
         }
         return ResponseEntity.ok(studentResponse);
+    }
+
+    // READ ONE STUDENT
+    @GetMapping("/getAll")
+    public ResponseEntity<List<Student>> getAllStudent(@PathVariable Long id) {
+        List<Student> studentList = studentService.getAllStudents();
+
+        if(studentList.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+        return ResponseEntity.ok(studentList);
     }
 }
