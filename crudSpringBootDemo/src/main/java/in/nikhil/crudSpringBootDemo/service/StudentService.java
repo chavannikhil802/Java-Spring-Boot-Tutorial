@@ -12,16 +12,21 @@ public class StudentService {
 
     private StudentRepository studentRepository;
 
+    // CONSTRUCTOR
     public StudentService(StudentRepository studentRepository) {
         this.studentRepository = studentRepository;
     }
 
+    // SERVICE TO CREATE A NEW STUDENT
     public Student createStudent(Student studentReq) {
         Student studentResp = studentRepository.save(studentReq);
         return studentResp;
     }
 
+    // SERVICE TO GET THE DETAILS OF A PARTICULAR STUDENT
     public Student getStudent(Long id) {
+
+        // CHECK IF THE RECORD ALREADY EXISTS OR NOT
         Optional<Student> studentResponse = studentRepository.findById(id);
 
         if(studentResponse.isPresent()) {
@@ -30,13 +35,16 @@ public class StudentService {
         return null;
     }
 
+    // SERVICE TO FETCH THE LIST OF ALL STUDENTS
     public List<Student> getAllStudents() {
         List<Student> studentList = studentRepository.findAll();
         return studentList;
     }
 
-    // UPDATE STUDENT
+    // SERVICE TO UPDATE STUDENT DETAILS
     public Student updateStudent(Long id, Student studentRequest) {
+
+        // CHECK IF THE RECORD ALREADY EXISTS OR NOT
         Optional<Student> existingStudent = studentRepository.findById(id);
 
         if(existingStudent.isEmpty()) {
@@ -51,5 +59,18 @@ public class StudentService {
         studentToSave.setAge(studentRequest.getAge());
 
         return studentRepository.save(studentToSave);
+    }
+
+    // SERVICE TO DELETE A RECORD
+    public Boolean deleteStudent(Long id) {
+        Boolean isStudent = studentRepository.existsById(id);
+
+        if(!isStudent) {
+            return false;
+        }
+
+        studentRepository.deleteById(id);
+
+        return true;
     }
 }
