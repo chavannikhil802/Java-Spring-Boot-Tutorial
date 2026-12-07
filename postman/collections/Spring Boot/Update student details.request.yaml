@@ -1,0 +1,22 @@
+$kind: http-request
+description: ""
+url: localhost:8080/api/students/update/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"age\": 33,\r
+
+    \    \"email\": \"nikhil@gmail.com\",\r
+
+    \    \"id\": 1,\r
+
+    \    \"name\": \"Nikhil Chavan\",\r
+
+    \    \"rollNo\": 11,\r
+
+    \    \"subject\": \"Spring MVC Framework\"\r
+
+    }"
+order: 4000
