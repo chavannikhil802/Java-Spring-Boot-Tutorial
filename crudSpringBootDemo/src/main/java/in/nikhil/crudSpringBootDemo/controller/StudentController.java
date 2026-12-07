@@ -46,4 +46,15 @@ public class StudentController {
         }
         return ResponseEntity.ok(studentList);
     }
+
+    // UPDATE STUDENT DETAILS
+    @PutMapping("/update/{id}")
+    public ResponseEntity<Student> updateStudent(@PathVariable Long id) {
+        Student studentResponse = studentService.updateStudent(id);
+
+        if(studentResponse == null) {
+            return ResponseEntity.notFound().build();
+        }
+        return ResponseEntity.ok(studentResponse);
+    }
 }
