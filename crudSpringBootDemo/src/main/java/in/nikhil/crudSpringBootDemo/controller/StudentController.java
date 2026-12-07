@@ -49,8 +49,8 @@ public class StudentController {
 
     // UPDATE STUDENT DETAILS
     @PutMapping("/update/{id}")
-    public ResponseEntity<Student> updateStudent(@PathVariable Long id) {
-        Student studentResponse = studentService.updateStudent(id);
+    public ResponseEntity<Student> updateStudent(@PathVariable Long id, @RequestBody Student studentRequest) {
+        Student studentResponse = studentService.updateStudent(id, studentRequest);
 
         if(studentResponse == null) {
             return ResponseEntity.notFound().build();
