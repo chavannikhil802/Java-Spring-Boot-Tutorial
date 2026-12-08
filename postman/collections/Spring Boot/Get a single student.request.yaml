@@ -1,5 +1,7 @@
 $kind: http-request
 description: ""
-url: localhost:8080/api/students/get/1
+url: localhost:8080/api/students/get?id=4
 method: GET
+queryParams:
+  id: "4"
 order: 2000
