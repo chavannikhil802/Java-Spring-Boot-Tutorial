@@ -47,7 +47,7 @@ public class StudentService {
     public Student updateStudent(Long id, Student studentRequest) {
 
         // CHECK IF THE RECORD ALREADY EXISTS OR NOT
-        Optional<Student> existingStudent = studentRepository.findById(id);
+        Optional<Student> existingStudent = studentRepository.findByIdAndDeletedIsFalse(id);
 
         if(existingStudent.isEmpty()) {
             return null;
@@ -59,6 +59,7 @@ public class StudentService {
         studentToSave.setSubject(studentRequest.getSubject());
         studentToSave.setEmail(studentRequest.getEmail());
         studentToSave.setAge(studentRequest.getAge());
+        studentToSave.setDeleted(false);
 
         return studentRepository.save(studentToSave);
     }
