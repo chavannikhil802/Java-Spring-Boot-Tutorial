@@ -74,4 +74,10 @@ public class StudentService {
 
         return true;
     }
+
+    // SERVICE TO DELETE STUDENT SOFTLY
+    public Boolean deleteStudentSoftly(Long id) {
+//        Boolean isStudent =
+        return false;
+    }
 }
