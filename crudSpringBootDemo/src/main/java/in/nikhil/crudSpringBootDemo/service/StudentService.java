@@ -39,7 +39,7 @@ public class StudentService {
 
     // SERVICE TO FETCH THE LIST OF ALL STUDENTS
     public List<Student> getAllStudents() {
-        List<Student> studentList = studentRepository.findAll();
+        List<Student> studentList = studentRepository.findAllAndDeletedIsFalse();
         return studentList;
     }
 
