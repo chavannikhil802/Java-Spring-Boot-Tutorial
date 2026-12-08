@@ -19,6 +19,7 @@ public class StudentService {
 
     // SERVICE TO CREATE A NEW STUDENT
     public Student createStudent(Student studentReq) {
+        studentReq.setDeleted(false);
         Student studentResp = studentRepository.save(studentReq);
         return studentResp;
     }
