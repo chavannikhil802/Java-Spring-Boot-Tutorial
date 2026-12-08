@@ -5,17 +5,19 @@ body:
   type: json
   content: "{\r
 
-    \    \"id\": 2, \r
+    \    \"id\": 3, \r
 
-    \    \"name\": \"Neha\", \r
+    \    \"name\": \"Narendra\", \r
 
-    \    \"email\": \"chavanneha@gmail.com\", \r
+    \    \"email\": \"narendra@gmail.com\", \r
 
-    \    \"age\": 31, \r
+    \    \"age\": 67, \r
 
-    \    \"rollNo\": 2, \r
+    \    \"rollNo\": 3, \r
 
-    \    \"subject\": \"Spring Boot\"\r
+    \    \"subject\": \"Fullstack\",\r
+
+    \    \"isDeleted\": true\r
 
     }"
 order: 1000
