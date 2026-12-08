@@ -39,7 +39,7 @@ public class StudentService {
 
     // SERVICE TO FETCH THE LIST OF ALL STUDENTS
     public List<Student> getAllStudents() {
-        List<Student> studentList = studentRepository.findAllAndDeletedIsFalse();
+        List<Student> studentList = studentRepository.findByDeletedIsFalse();
         return studentList;
     }
 
@@ -79,7 +79,15 @@ public class StudentService {
 
     // SERVICE TO DELETE STUDENT SOFTLY
     public Boolean deleteStudentSoftly(Long id) {
-//        Boolean isStudent =
-        return false;
+        Optional<Student> existingStudent = studentRepository.findByIdAndDeletedIsFalse(id);
+
+        if(existingStudent.isEmpty()) {
+            return false;
+        }
+
+        Student studentToSave = existingStudent.get();
+        studentToSave.setDeleted(true);
+        studentRepository.save(studentToSave);
+        return true;
     }
 }
