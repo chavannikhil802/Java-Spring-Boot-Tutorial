@@ -29,7 +29,7 @@ public class StudentService {
     public Student getStudent(Long id) {
 
         // CHECK IF THE RECORD ALREADY EXISTS OR NOT
-        Optional<Student> studentResponse = studentRepository.findById(id);
+        Optional<Student> studentResponse = studentRepository.findByIdAndDeletedIsFalse(id);
 
         if(studentResponse.isPresent()) {
             return studentResponse.get();
