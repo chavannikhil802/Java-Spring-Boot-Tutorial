@@ -15,9 +15,7 @@ body:
 
     \    \"rollNo\": 3, \r
 
-    \    \"subject\": \"Fullstack\",\r
-
-    \    \"isDeleted\": true\r
+    \    \"subject\": \"Fullstack\"\r
 
     }"
 order: 1000
