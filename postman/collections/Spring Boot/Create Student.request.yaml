@@ -5,17 +5,17 @@ body:
   type: json
   content: "{\r
 
-    \    \"id\": 3, \r
+    \    \"id\": 4, \r
 
-    \    \"name\": \"Narendra\", \r
+    \    \"name\": \"Savita\", \r
 
-    \    \"email\": \"narendra@gmail.com\", \r
+    \    \"email\": \"savita@gmail.com\", \r
 
-    \    \"age\": 67, \r
+    \    \"age\": 57, \r
 
-    \    \"rollNo\": 3, \r
+    \    \"rollNo\": 4, \r
 
-    \    \"subject\": \"Fullstack\"\r
+    \    \"subject\": \"MERN\"\r
 
     }"
 order: 1000
