@@ -29,7 +29,7 @@ public class StudentService {
     public Student getStudent(Long id) {
 
         // CHECK IF THE RECORD ALREADY EXISTS OR NOT
-        Optional<Student> studentResponse = studentRepository.findByIdAndDeletedIsFalse(id);
+        Optional<Student> studentResponse = studentRepository.findByIdAndIsDeletedIsFalse(id);
 
         if(studentResponse.isPresent()) {
             return studentResponse.get();
@@ -39,7 +39,7 @@ public class StudentService {
 
     // SERVICE TO FETCH THE LIST OF ALL STUDENTS
     public List<Student> getAllStudents() {
-        List<Student> studentList = studentRepository.findByDeletedIsFalse();
+        List<Student> studentList = studentRepository.findByIsDeletedIsFalse();
         return studentList;
     }
 
@@ -47,7 +47,7 @@ public class StudentService {
     public Student updateStudent(Long id, Student studentRequest) {
 
         // CHECK IF THE RECORD ALREADY EXISTS OR NOT
-        Optional<Student> existingStudent = studentRepository.findByIdAndDeletedIsFalse(id);
+        Optional<Student> existingStudent = studentRepository.findByIdAndIsDeletedIsFalse(id);
 
         if(existingStudent.isEmpty()) {
             return null;
@@ -79,7 +79,7 @@ public class StudentService {
 
     // SERVICE TO DELETE STUDENT SOFTLY
     public Boolean deleteStudentSoftly(Long id) {
-        Optional<Student> existingStudent = studentRepository.findByIdAndDeletedIsFalse(id);
+        Optional<Student> existingStudent = studentRepository.findByIdAndIsDeletedIsFalse(id);
 
         if(existingStudent.isEmpty()) {
             return false;

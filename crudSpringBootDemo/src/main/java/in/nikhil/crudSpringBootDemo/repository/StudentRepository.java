@@ -10,7 +10,7 @@ import java.util.Optional;
 //@Repository
 public interface StudentRepository extends JpaRepository<Student, Long> {
 
-    Optional<Student> findByIdAndDeletedIsFalse(Long id);
+    Optional<Student> findByIdAndIsDeletedIsFalse(Long id);
 
-    List<Student> findByDeletedIsFalse();
+    List<Student> findByIsDeletedIsFalse();
 }
