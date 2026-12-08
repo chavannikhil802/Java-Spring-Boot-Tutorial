@@ -1,0 +1,28 @@
+{
+    "name": "Savita", 
+    "email": "savita@gmail.com", 
+    "age": 57, 
+    "rollNo": 4, 
+    "subject": "MERN"
+}
+{
+    "name": "Nikhil", 
+    "email": "nikhil@gmail.com", 
+    "age": 34, 
+    "rollNo": 2, 
+    "subject": "Spring Boot"
+}
+{
+    "name": "Neha", 
+    "email": "neha@gmail.com", 
+    "age": 31, 
+    "rollNo": 1, 
+    "subject": "Spring MVC"
+}
+{
+    "name": "Narendra", 
+    "email": "narendra@gmail.com", 
+    "age": 67, 
+    "rollNo": 3, 
+    "subject": "Full stack"
+}
