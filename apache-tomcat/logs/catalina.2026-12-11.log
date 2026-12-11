@@ -40,3 +40,45 @@
 11-Dec-2026 12:17:00.582 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\Lenovo\Downloads\apache-tomcat-10.1.63\apache-tomcat-10.1.63\webapps\ROOT] has finished in [45] ms
 11-Dec-2026 12:17:00.588 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
 11-Dec-2026 12:17:00.639 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1349] milliseconds
+11-Dec-2026 12:20:11.855 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.63
+11-Dec-2026 12:20:11.859 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 4 2026 14:39:31 UTC
+11-Dec-2026 12:20:11.859 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.63.0
+11-Dec-2026 12:20:11.860 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-Dec-2026 12:20:11.860 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-Dec-2026 12:20:11.860 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-Dec-2026 12:20:11.860 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-26.0.2.1
+11-Dec-2026 12:20:11.861 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2.1+1-7
+11-Dec-2026 12:20:11.861 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+11-Dec-2026 12:20:11.861 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat
+11-Dec-2026 12:20:11.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat
+11-Dec-2026 12:20:11.871 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\conf\logging.properties
+11-Dec-2026 12:20:11.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-Dec-2026 12:20:11.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+11-Dec-2026 12:20:11.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+11-Dec-2026 12:20:11.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+11-Dec-2026 12:20:11.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-Dec-2026 12:20:11.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+11-Dec-2026 12:20:11.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-Dec-2026 12:20:11.873 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-Dec-2026 12:20:11.874 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-Dec-2026 12:20:11.874 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-Dec-2026 12:20:11.874 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat
+11-Dec-2026 12:20:11.874 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat
+11-Dec-2026 12:20:11.875 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\temp
+11-Dec-2026 12:20:11.888 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-26.0.2.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;E:\angular-projects\node-angular-project\mongodb\bin\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;%JAVA_HOME%\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Lenovo\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\Lenovo\AppData\Local\Programs\Python\Python312\;C:\Users\Lenovo\AppData\Local\Microsoft\WindowsApps;C:\Users\Lenovo\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Lenovo\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\Users\Lenovo\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;.]
+11-Dec-2026 12:20:12.171 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+11-Dec-2026 12:20:12.200 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [548] milliseconds
+11-Dec-2026 12:20:12.252 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-Dec-2026 12:20:12.252 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.63]
+11-Dec-2026 12:20:12.267 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\docs]
+11-Dec-2026 12:20:12.599 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\docs] has finished in [332] ms
+11-Dec-2026 12:20:12.599 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\examples]
+11-Dec-2026 12:20:12.995 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\examples] has finished in [396] ms
+11-Dec-2026 12:20:12.995 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\host-manager]
+11-Dec-2026 12:20:13.027 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\host-manager] has finished in [32] ms
+11-Dec-2026 12:20:13.027 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\manager]
+11-Dec-2026 12:20:13.074 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\manager] has finished in [47] ms
+11-Dec-2026 12:20:13.074 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\ROOT]
+11-Dec-2026 12:20:13.091 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [E:\Java Springboot\Spring Boot Video Tutorial\Java-Spring-Boot-Tutorial\apache-tomcat\webapps\ROOT] has finished in [17] ms
+11-Dec-2026 12:20:13.107 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+11-Dec-2026 12:20:13.138 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [935] milliseconds
